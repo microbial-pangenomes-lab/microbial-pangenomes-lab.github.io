@@ -39,6 +39,13 @@
      - name: Sommer, Djamalova et al., Microbial Genomics, 2023
        url: https://doi.org/10.1099/mgen.0.001129
 
+ - name: bac-nortia
+   description: "A command-line tool to train shallow-learning and tabular foundation models on bacterial genomic data for phenotype prediction and causal variant identification."
+   repo: https://github.com/microbial-pangenomes-lab/bac-nortia
+   papers:
+     - name: Masoni and Galardini, bioRxiv preprint, 2026
+       url: https://doi.org/10.64898/2026.12.23.776492
+
  - name: tenet
    description: "Transmission Events NETworks: a pipeline to go from bacterial genome assemblies to transmission events networks."
    repo: https://github.com/jburgaya/tenet

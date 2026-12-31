@@ -152,7 +152,8 @@ group: publications
 
 	<!--Biorxiv - optional -->
 	{% if publication.biorxiv2 %}
-	<li>Biorxiv Preprint: <a href="https://dx.doi.org/10.64898/{{publication.biorxiv2}}"> {{publication.biorxiv2 | split: "." | last }}</a></li>
+	Biorxiv Preprint: <a href="https://dx.doi.org/10.64898/{{publication.biorxiv2}}"> {{publication.biorxiv2 | split: "." | last }}</a>
+	<br>
 	{% endif %}
 
 	<!--Biorxiv - optional -->

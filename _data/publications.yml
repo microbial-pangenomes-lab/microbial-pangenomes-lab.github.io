@@ -46,6 +46,21 @@
 #     - name: Celebratory Tweetstorm by corresponding author First Surname
 #       url: https://twitter.com/mctucsf/status/1172334750205218816
 
+ - title: "Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes"
+   citation: "**Masoni, A.**, & **Galardini, M.** (2026). Application of modern shallow-learning and tabular foundation models for the prediction of bacterial phenotypes (p. 2026.12.23.776492). bioRxiv. https://doi.org/10.64898/2026.12.23.776492"
+   date: '202612'
+   image: '/static/img/pub/masoni_2026.jpg'
+   biorxiv2: '2026.12.23.776492'
+   links:
+     - name: Software repository
+       url: https://github.com/microbial-pangenomes-lab/bac-nortia
+     - name: Benchmark repository
+       url: https://github.com/microbial-pangenomes-lab/GWAS-benchmark
+     - name: Benchmark genomes
+       url: https://huggingface.co/datasets/microbial-pangenomes-lab/GWAS-benchmark
+     - name: Literature parsing repository
+       url: https://github.com/microbial-pangenomes-lab/2026_literature_parsing
+
  - title: "Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes"
    citation: "**Damaris, B. F.**, **Vu, T.-H.**, Zietek, M., Heroven, A. K., Erdmann, J., Typas, A., Häussler, S., & **Galardini, M.** (2026). Cis genetic variation drives gene expression changes in the E. coli and P. aeruginosa pangenomes. Molecular Systems Biology. https://doi.org/10.1038/s44320-026-00245-2"
    date: '202611'

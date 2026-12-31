@@ -46,6 +46,14 @@
 #     - name: Celebratory Tweetstorm by corresponding author First Surname
 #       url: https://twitter.com/mctucsf/status/1172334750205218816
 
+ - title: "Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks"
+   citation: "Horsfield, S. T., **Masoni, A.**, Wiatrak, M., McInerney, J. O., **Galardini, M.**, Bentley, S. D., Colijn, C., & Lees, J. A. (2026). Species-specific transformer models of bacterial gene order and content for genomic surveillance tasks (p. 2026.04.28.721069). bioRxiv. https://doi.org/10.64898/2026.04.28.721069"
+   date: '202612'
+   biorxiv2: '2026.04.28.721069'
+   links:
+     - name: Software code
+       url: https://github.com/samhorsfield96/PanBART
+
  - title: "Pervasive phosphorylation by phage T7 kinase disarms bacterial defenses"
    citation: "Bartolec, T., Mitosch, K., Potel, C., Corona, F., Yang, A. L. J., ... **Galardini, M.**, Typas, A., & Savitski, M. M. (2026). Pervasive phosphorylation by phage T7 kinase disarms bacterial defences. Nature, 1–11."
    date: '202608'
