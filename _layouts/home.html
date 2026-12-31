@@ -14,8 +14,31 @@
     </div>
     <div class="row">
         <div class="col">
-             <h3> Interested in joining the lab? </h3>
-             Have a look at the <a href="{{ site.url }}/join">instructions</a> and please get in touch!.<br>
+            <h3> Recent Publications </h3>
+            <ul>
+              {% for publication in site.data.publications limit: 3 %}
+                {% if publication.pmid %}
+                  {% assign pub_url = "https://www.ncbi.nlm.nih.gov/pubmed/" | append: publication.pmid %}
+                {% elsif publication.biorxiv2 %}
+                  {% assign pub_url = "https://dx.doi.org/10.64898/" | append: publication.biorxiv2 %}
+                {% elsif publication.biorxiv %}
+                  {% assign pub_url = "https://dx.doi.org/10.1101/" | append: publication.biorxiv %}
+                {% elsif publication.medrxiv2 %}
+                  {% assign pub_url = "https://dx.doi.org/10.64898/" | append: publication.medrxiv2 %}
+                {% elsif publication.medrxiv %}
+                  {% assign pub_url = "https://dx.doi.org/10.1101/" | append: publication.medrxiv %}
+                {% elsif publication.arxiv %}
+                  {% assign pub_url = "https://arxiv.org/abs/" | append: publication.arxiv %}
+                {% elsif publication.chemrxiv %}
+                  {% assign pub_url = "https://doi.org/10.26434/chemrxiv." | append: publication.chemrxiv %}
+                {% elsif publication.doi %}
+                  {% assign pub_url = "https://doi.org/" | append: publication.doi %}
+                {% else %}
+                  {% assign pub_url = "/publications" %}
+                {% endif %}
+                <li><a href="{{ pub_url }}">{{ publication.title }}</a></li>
+              {% endfor %}
+            </ul>
         </div>
         <div class="col">
             <h3> Recent Posts </h3>

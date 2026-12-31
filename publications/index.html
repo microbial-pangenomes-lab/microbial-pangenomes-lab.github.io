@@ -115,6 +115,24 @@ group: publications
                 data-style="small_rectangle"></span>
             <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
             <div class='altmetric-embed' data-pmid='{{publication.pmid}}' data-hide-less-than='1' data-badge-popover='right' data-link-target='_blank'></div>
+            {% elsif publication.biorxiv2 or publication.medrxiv2 %}
+			<strong>Article metrics</strong>
+            <span class="__dimensions_badge_embed__" data-doi="10.64898/{{publication.biorxiv2}}{{publication.medrxiv2}}"
+                data-style="small_rectangle"></span>
+            <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+            <div class='altmetric-embed' data-doi='10.64898/{{publication.biorxiv2}}{{publication.medrxiv2}}' data-hide-less-than='1' data-badge-popover='right' data-link-target='_blank'></div>
+            {% elsif publication.biorxiv or publication.medrxiv %}
+			<strong>Article metrics</strong>
+            <span class="__dimensions_badge_embed__" data-doi="10.1101/{{publication.biorxiv}}{{publication.medrxiv}}"
+                data-style="small_rectangle"></span>
+            <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+            <div class='altmetric-embed' data-doi='10.1101/{{publication.biorxiv}}{{publication.medrxiv}}' data-hide-less-than='1' data-badge-popover='right' data-link-target='_blank'></div>
+            {% elsif publication.doi %}
+			<strong>Article metrics</strong>
+            <span class="__dimensions_badge_embed__" data-doi="{{publication.doi}}"
+                data-style="small_rectangle"></span>
+            <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+            <div class='altmetric-embed' data-doi='{{publication.doi}}' data-hide-less-than='1' data-badge-popover='right' data-link-target='_blank'></div>
             {% endif %}
 
             <br/>
@@ -231,6 +249,21 @@ group: publications
              data-style="small_rectangle"></span>
         <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
         <div class='altmetric-embed' data-pmid='{{publication.pmid}}' data-hide-less-than='1' data-badge-popover='left' data-link-target='_blank'></div>
+        {% elsif publication.biorxiv2 or publication.medrxiv2 %}
+        <span class="__dimensions_badge_embed__" data-doi="10.64898/{{publication.biorxiv2}}{{publication.medrxiv2}}"
+             data-style="small_rectangle"></span>
+        <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+        <div class='altmetric-embed' data-doi='10.64898/{{publication.biorxiv2}}{{publication.medrxiv2}}' data-hide-less-than='1' data-badge-popover='left' data-link-target='_blank'></div>
+        {% elsif publication.biorxiv or publication.medrxiv %}
+        <span class="__dimensions_badge_embed__" data-doi="10.1101/{{publication.biorxiv}}{{publication.medrxiv}}"
+             data-style="small_rectangle"></span>
+        <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+        <div class='altmetric-embed' data-doi='10.1101/{{publication.biorxiv}}{{publication.medrxiv}}' data-hide-less-than='1' data-badge-popover='left' data-link-target='_blank'></div>
+        {% elsif publication.doi %}
+        <span class="__dimensions_badge_embed__" data-doi="{{publication.doi}}"
+             data-style="small_rectangle"></span>
+        <script async src="https://badge.dimensions.ai/badge.js" charset="utf-8"></script>
+        <div class='altmetric-embed' data-doi='{{publication.doi}}' data-hide-less-than='1' data-badge-popover='left' data-link-target='_blank'></div>
         {% endif %}
 
 {% endfor %}
