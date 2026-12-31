@@ -2,10 +2,6 @@
   link: "/"
   group: home
 
-- name: research
-  link: "/research"
-  group: research
-
 - name: publications
   link: "/publications"
   group: publications
@@ -21,10 +17,6 @@
 - name: news
   link: "/news"
   group: news
-
-- name: join
-  link: "/join"
-  group: join
 
 - name: contact
   link: "/contact"
